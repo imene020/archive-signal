@@ -1,0 +1,104 @@
+{
+  "power": {
+    "gold": {
+      "8.0": 1.0,
+      "16.0": 1.0,
+      "24.0": 1.0,
+      "32.0": 1.0,
+      "48.0": 1.0,
+      "64.0": 1.0,
+      "96.0": 1.0
+    },
+    "ocr": {
+      "8.0": 1.0,
+      "16.0": 1.0,
+      "24.0": 1.0,
+      "32.0": 1.0,
+      "48.0": 1.0,
+      "64.0": 1.0,
+      "96.0": 1.0
+    },
+    "corrected": {
+      "8.0": 1.0,
+      "16.0": 1.0,
+      "24.0": 1.0,
+      "32.0": 1.0,
+      "48.0": 1.0,
+      "64.0": 1.0,
+      "96.0": 1.0
+    }
+  },
+  "thresholds": {
+    "gold": 6.088816939430583,
+    "ocr": 7.280118634181724,
+    "corrected": 6.822551384771472
+  },
+  "null_mean": {
+    "gold": 2.4647633252300825,
+    "ocr": 2.635344297345889,
+    "corrected": 2.445412770241207
+  },
+  "settings": {
+    "n_bins": 40,
+    "onset": 30,
+    "lead": 8,
+    "baseline_bins": 20,
+    "n_trials": 20,
+    "alpha": 0.05,
+    "note": "crisis onset and marker signal are planted, not historical",
+    "marker_corruption": {
+      "gold": 0.0,
+      "ocr": 0.7027010438641158,
+      "corrected": 0.7027010438641158
+    }
+  },
+  "language": "DE",
+  "cer": 0.26040694350862337,
+  "markers": [
+    "vielen",
+    "alter",
+    "dinge",
+    "warum",
+    "steht",
+    "brust",
+    "derselben",
+    "können",
+    "anders",
+    "kraft",
+    "anderen",
+    "sache",
+    "herzen",
+    "jeden",
+    "welchen",
+    "weder",
+    "leute",
+    "freiheit",
+    "schön",
+    "kirche",
+    "sollen",
+    "deutsche",
+    "jugend",
+    "wußte",
+    "zimmer",
+    "jedoch",
+    "meines",
+    "dadurch",
+    "gesellschaft",
+    "kinder",
+    "stelle",
+    "heidi",
+    "sonne",
+    "plötzlich",
+    "gedanken",
+    "müssen",
+    "besser",
+    "langen",
+    "jedem",
+    "stimme"
+  ],
+  "floor_at_80pct": {
+    "gold": 8.0,
+    "ocr": 8.0,
+    "corrected": 8.0
+  }
+}

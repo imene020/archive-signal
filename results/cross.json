@@ -1,0 +1,64 @@
+{
+  "FR": {
+    "auroc_own_language": 0.8185003299960518,
+    "error_rate": 0.1722,
+    "lexicon": 10619,
+    "n_tokens": 20000
+  },
+  "EN": {
+    "auroc_own_language": 0.8490842094415808,
+    "error_rate": 0.2991197183098592,
+    "lexicon": 3412,
+    "n_tokens": 11360,
+    "auroc_french_detector": 0.831927560858161
+  },
+  "ES": {
+    "auroc_own_language": 0.8487856743891753,
+    "error_rate": 0.5219,
+    "lexicon": 5622,
+    "n_tokens": 20000,
+    "auroc_french_detector": 0.835243224010671
+  },
+  "NL": {
+    "auroc_own_language": 0.9083373588838316,
+    "error_rate": 0.36355,
+    "lexicon": 7515,
+    "n_tokens": 20000,
+    "auroc_french_detector": 0.899077171923469
+  },
+  "DE": {
+    "auroc_own_language": 0.9053622661592071,
+    "error_rate": 0.39765,
+    "lexicon": 27216,
+    "n_tokens": 20000,
+    "auroc_french_detector": 0.870642599564798
+  },
+  "CZ": {
+    "auroc_own_language": 0.8959111122170169,
+    "error_rate": 0.2539376406300225,
+    "lexicon": 3821,
+    "n_tokens": 12444,
+    "auroc_french_detector": 0.8494183712007592
+  },
+  "BG": {
+    "auroc_own_language": 0.8565365335292736,
+    "error_rate": 0.3661,
+    "lexicon": 4005,
+    "n_tokens": 20000,
+    "auroc_french_detector": 0.8278658960052663
+  },
+  "SL": {
+    "auroc_own_language": 0.8065738884767134,
+    "error_rate": 0.28656089882091484,
+    "lexicon": 3355,
+    "n_tokens": 16199,
+    "auroc_french_detector": 0.8147109915124993
+  },
+  "PL": {
+    "auroc_own_language": 0.8809393876909877,
+    "error_rate": 0.5376460406750324,
+    "lexicon": 3484,
+    "n_tokens": 13866,
+    "auroc_french_detector": 0.8549573215301793
+  }
+}

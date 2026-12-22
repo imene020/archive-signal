@@ -1,0 +1,104 @@
+{
+  "power": {
+    "gold": {
+      "8.0": 0.0,
+      "16.0": 0.0,
+      "24.0": 0.0,
+      "32.0": 1.0,
+      "48.0": 1.0,
+      "64.0": 1.0,
+      "96.0": 1.0
+    },
+    "ocr": {
+      "8.0": 0.0,
+      "16.0": 0.0,
+      "24.0": 0.0,
+      "32.0": 0.95,
+      "48.0": 1.0,
+      "64.0": 1.0,
+      "96.0": 1.0
+    },
+    "corrected": {
+      "8.0": 0.0,
+      "16.0": 0.0,
+      "24.0": 0.0,
+      "32.0": 0.95,
+      "48.0": 1.0,
+      "64.0": 1.0,
+      "96.0": 1.0
+    }
+  },
+  "thresholds": {
+    "gold": 6.11238256583689,
+    "ocr": 6.292010941108686,
+    "corrected": 5.850793273523822
+  },
+  "null_mean": {
+    "gold": 2.5137553837454223,
+    "ocr": 2.6049349570735956,
+    "corrected": 2.5719600147200277
+  },
+  "settings": {
+    "n_bins": 40,
+    "onset": 30,
+    "lead": 8,
+    "baseline_bins": 20,
+    "n_trials": 20,
+    "alpha": 0.05,
+    "note": "crisis onset and marker signal are planted, not historical",
+    "marker_corruption": {
+      "gold": 0.0,
+      "ocr": 0.1817307428068922,
+      "corrected": 0.1817307428068922
+    }
+  },
+  "language": "FR",
+  "cer": 0.08917914688026227,
+  "markers": [
+    "ceulx",
+    "valoir",
+    "omnia",
+    "elles",
+    "propter",
+    "parte",
+    "ycellui",
+    "print",
+    "tenore",
+    "datum",
+    "autrement",
+    "ladite",
+    "points",
+    "especial",
+    "chascune",
+    "auctoritate",
+    "tenuz",
+    "tellement",
+    "cousin",
+    "desdiz",
+    "libras",
+    "receu",
+    "services",
+    "faisant",
+    "puisse",
+    "millesimo",
+    "tantost",
+    "actum",
+    "frere",
+    "stabile",
+    "laissent",
+    "estant",
+    "ipsius",
+    "paris",
+    "dicta",
+    "propre",
+    "gratia",
+    "regni",
+    "plain",
+    "rentes"
+  ],
+  "floor_at_80pct": {
+    "gold": 32.0,
+    "ocr": 32.0,
+    "corrected": 32.0
+  }
+}

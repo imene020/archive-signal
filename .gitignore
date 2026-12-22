@@ -1,0 +1,7 @@
+data_raw/
+results/corpus.json.gz
+results/*.pkl
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/

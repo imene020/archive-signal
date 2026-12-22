@@ -1,0 +1,68 @@
+{
+  "detector": {
+    "auroc": 0.8497137939251148,
+    "n_tokens": 40000,
+    "error_rate": 0.202425,
+    "coefficients": {
+      "in_lexicon": -0.507,
+      "log_freq": -0.639,
+      "char_lm": -0.254,
+      "length": 0.214,
+      "nonalpha_frac": 0.113,
+      "has_digit": 0.0,
+      "n_candidates": 0.288,
+      "best_margin": -0.377
+    },
+    "flagging": {
+      "0.1": {
+        "flag_rate": 0.1,
+        "precision": 0.7515,
+        "recall": 0.3712486105965172
+      },
+      "0.2": {
+        "flag_rate": 0.2,
+        "precision": 0.62375,
+        "recall": 0.6162776336914907
+      },
+      "0.3": {
+        "flag_rate": 0.3,
+        "precision": 0.49375,
+        "recall": 0.731752500926269
+      }
+    }
+  },
+  "correction": {
+    "naive: nearest lexicon word": {
+      "applied": 4837,
+      "fixed": 710,
+      "broke": 1321,
+      "wer_before": 0.194275,
+      "wer_after": 0.20955,
+      "relative_change": -0.07862565950328135
+    },
+    "gated on lexicon membership": {
+      "applied": 4837,
+      "fixed": 710,
+      "broke": 1321,
+      "wer_before": 0.194275,
+      "wer_after": 0.20955,
+      "relative_change": -0.07862565950328135
+    },
+    "gated + identity hypothesis": {
+      "applied": 1568,
+      "fixed": 152,
+      "broke": 110,
+      "wer_before": 0.194275,
+      "wer_after": 0.193225,
+      "relative_change": 0.005404709818556146
+    },
+    "gated + identity + detector": {
+      "applied": 1403,
+      "fixed": 75,
+      "broke": 79,
+      "wer_before": 0.194275,
+      "wer_after": 0.194375,
+      "relative_change": -0.0005147342684338643
+    }
+  }
+}
