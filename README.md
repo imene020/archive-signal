@@ -22,7 +22,7 @@ The [ICDAR 2019 Competition on Post-OCR Text Correction](https://sites.google.co
 
 ![error rates](results/error_rates.png)
 
-**What the errors actually are** (French, from the alignment): 38% are characters the OCR invented, 33% are characters it dropped, 29% are substitutions. The single most common error is a lost comma (8.3% of all errors), followed by a spurious space (7.1%) and a lost space (5.1%). **Nearly a fifth of all errors are word-boundary damage**, which is why token-level accuracy collapses faster than character-level accuracy.
+**What the errors actually are** (French, from the alignment): 37.9% are characters the OCR invented, 34.2% are characters it dropped, 27.8% are substitutions. The single most common error is a lost comma (8.1% of all errors), followed by a spurious space (7.2%) and a lost space (5.4%). **14.8% of all errors are word-boundary damage**, which is why token-level accuracy collapses faster than character-level accuracy.
 
 ## 1. Correction: the naive pipeline makes it worse
 
@@ -69,7 +69,7 @@ Each language gets its own detector, and then the **French detector is applied u
 
 ![detector](results/detector.png)
 
-The French detector loses on average 0.025 AUROC against a detector trained on the target language, and on Slovenian it is slightly *better* than the local one. The features generalise because they describe the shape of OCR failure, not the shape of French. For a comparative programme this matters: a trust layer built on one national archive can be carried to the others without re-annotation.
+The French detector loses on average 0.021 AUROC against a detector trained on the target language, and on Slovenian it is slightly *better* than the local one. The features generalise because they describe the shape of OCR failure, not the shape of French. For a comparative programme this matters: a trust layer built on one national archive can be carried to the others without re-annotation.
 
 ## 4. Can the archive still carry a precursor signal?
 
